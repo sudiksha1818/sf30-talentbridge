@@ -1,0 +1,45 @@
+Day 5 – Recruiters and Hiring Managers
+
+Salesforce 30-Day Challenge 🚀
+
+Objective
+
+To understand Field-Level Security and Permission Sets in Salesforce.
+
+Tasks Completed
+
+1. Created a Hiring Manager user.
+2. Configured Field-Level Security for the Application Stage field.
+3. Made the Stage field read-only for Standard Users.
+4. Created the TB Hiring Manager Permission Set.
+5. Assigned Read access to Job Opening, Candidate and Application.
+6. Created the TB Recruiter Permission Set.
+7. Provided Read, Create and Edit permissions for all three objects.
+8. Enabled Edit Access for the Application Stage field.
+9. Tested permissions by logging in as the Hiring Manager.
+10. Removed the Recruiter Permission Set after testing.
+
+Key Learnings
+
+- Field-Level Security controls whether users can view or edit fields.
+- Permission Sets provide additional permissions to selected users.
+- Different users can have different access levels.
+- Permission Sets help manage user access without creating multiple profiles.
+
+Challenge Faced
+
+Understanding how Field-Level Security and Permission Sets work together.
+
+How I Solved It
+
+I created two Permission Sets and tested the access permissions by logging in as the Hiring Manager.
+
+Conclusion
+
+Successfully learned how to manage user access using Field-Level Security and Permission Sets in Salesforce.
+
+Day 5 Status
+
+Completed – Salesforce 30-Day Challenge.
+
+#PermiesIntelliSF30 #Salesforce #Day5
