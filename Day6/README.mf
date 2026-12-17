@@ -1,0 +1,55 @@
+Day 6 – Interview Reminders with Flow
+
+Objective
+
+To automate interview reminders using Salesforce Record-Triggered Flow.
+
+Theory
+
+Salesforce Flow is a declarative automation tool used to automate business processes without writing code.
+
+In this challenge, I created a Record-Triggered Flow on the Application object. The flow runs when an application's Stage changes to Interview.
+
+When the condition is met, Salesforce automatically creates a Task for the recruiter.
+
+Configuration
+
+- Object: Application
+- Trigger: Record is created or updated
+- Condition: Stage__c = Interview
+- Run Option: Only when updated to meet the condition requirements
+- Optimization: Actions and Related Records
+
+Task Details
+
+- Subject: Schedule interview
+- Related To ID: Application Record ID
+- Priority: High
+- Assigned To ID: Job Opening Owner ID
+- Due Date: Two days from today
+
+Formula Used
+
+TODAY() + 2
+
+Testing
+
+1. Opened Priya's Application record.
+2. Changed the application stage to Interview.
+3. Saved the record.
+4. Checked the Activity section.
+5. Verified that the Schedule interview task was created successfully.
+
+What I Learned
+
+- How to create Record-Triggered Flows.
+- How to use Create Records.
+- How to create Date Formula resources.
+- How to automate tasks in Salesforce.
+- How to test and activate a Flow.
+
+Result
+
+Successfully created and tested an automated interview reminder using Salesforce Flow.
+
+Day 6/30 – Salesforce Learning Challenge
