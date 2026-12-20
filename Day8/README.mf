@@ -1,0 +1,15 @@
+Day 8 – Duplicate Candidates
+
+Topics Learned:
+
+- Lists, Sets and Maps in Apex.
+- Created an Apex class named "CandidateDuplicates".
+- Grouped candidates using email addresses.
+- Used "trim()" and "toLowerCase()" to normalize emails.
+- Identified duplicate email addresses using a Set.
+
+Key Learning: Maps help group records using keys, while Sets help store unique values.
+
+Practical Implementation: Created duplicate candidate records and successfully identified duplicate emails using Execute Anonymous.
+
+Screenshots: Added Day 8 implementation and output screenshots.
