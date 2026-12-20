@@ -1,0 +1,20 @@
+Day 7 – Import Day: Your First Apex
+
+What I learned
+
+- Learned how to use Salesforce Developer Console.
+- Executed Apex code using Execute Anonymous Window.
+- Learned the difference between all-or-none insert and partial save.
+- Used Database.insert(records, false) to save valid records.
+- Created applications for valid candidates.
+
+Practical Work
+
+- Inserted Rahul Verma and Anita Das successfully.
+- Identified Kiran Kumar's invalid experience value.
+- Added Kiran manually with the corrected experience of 1 year.
+- Created 2 applications for Salesforce Developer.
+
+Key Learning
+
+Partial save allows valid records to be saved even when some records fail validation.
