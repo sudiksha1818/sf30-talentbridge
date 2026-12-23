@@ -1,0 +1,21 @@
+Day 9 – Questions the Client Asks
+
+Practical Work Completed
+
+- Retrieved open job openings with zero applicants using SOQL WHERE conditions.
+- Queried applications in the Interview stage.
+- Retrieved Candidate, Job Opening and Client details using Child-to-Parent relationships.
+- Retrieved related applications for each Job Opening using Parent-to-Child relationship queries.
+- Used SOQL subqueries to access related child records.
+- Executed Apex code using AggregateResult to count applications at each stage.
+- Used COUNT() and GROUP BY to summarize application records.
+- Practised bind variables to filter candidates based on total experience.
+
+Key Learnings
+
+- Improved understanding of SOQL filtering and relationship queries.
+- Learned how to retrieve parent and child records.
+- Practised aggregate queries using Apex.
+- Understood how bind variables work in SOQL.
+
+Status: Day 9 – Completed ✅
