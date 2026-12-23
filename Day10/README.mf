@@ -1,0 +1,37 @@
+Day 10 – The Client Sends the Sheet Again
+
+Topics Covered
+
+- DML Operations in Apex
+- Insert
+- Update
+- Upsert using External ID
+- Delete
+- Undelete
+
+What I Learned
+
+1. Insert: Used to create new records.
+2. Update: Used to modify existing records.
+3. Upsert: Updates existing records or creates new records using an External ID.
+4. Delete: Used to delete records.
+5. Undelete: Used to restore deleted records.
+
+Practical Tasks Completed
+
+- Enabled Email as an External ID.
+- Performed upsert on Candidate records.
+- Updated QA Engineer applications from Applied to Screening.
+- Deleted Meena Iyer using Apex.
+- Retrieved the deleted record using ALL ROWS.
+- Restored Meena using undelete.
+
+Key Learning
+
+Upsert helps prevent duplicate records during repeated data imports by matching records using an External ID.
+
+Day 10 Status
+
+Completed the Day 10 Salesforce 30-Day Challenge.
+
+#Salesforce #Apex #SOQL #DML #LearningByBuilding
