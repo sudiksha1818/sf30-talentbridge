@@ -1,0 +1,47 @@
+Day 11 – Hitting the Limits
+
+Topics Covered
+
+- Salesforce Governor Limits
+- SOQL Queries
+- SOQL inside loops
+- Bulkification
+- Relationship Queries
+- Set and Map in Apex
+
+Practical Implementation
+
+1. Loaded 150 Candidates
+
+- Created one Job Opening.
+- Inserted 150 Candidate records.
+- Created 150 Application records.
+- Used bulk DML operations.
+
+2. Understanding Governor Limits
+
+- Executed Apex code containing SOQL inside a loop.
+- Observed the Too Many SOQL Queries error.
+- Learned why queries inside loops are not recommended.
+
+3. Bulkification
+
+- Rewrote the code using a relationship query.
+- Accessed Candidate experience using "Candidate__r.Total_Experience__c".
+- Reduced SOQL queries.
+
+4. Bonus Challenge
+
+- Explored Set and Map in Apex.
+- Collected unique Candidate IDs.
+- Retrieved Candidate records using a Map.
+
+Key Learning
+
+Bulkification helps process multiple records efficiently while staying within Salesforce Governor Limits.
+
+Interview Question
+
+What is Bulkification?
+
+Bulkification is the process of writing Apex code that handles multiple records efficiently while avoiding unnecessary SOQL queries and DML statements inside loops.
