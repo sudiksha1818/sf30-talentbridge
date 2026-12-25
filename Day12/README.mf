@@ -1,0 +1,47 @@
+Day 12 – First Trigger | Salesforce 30-Day Challenge
+
+Objective
+
+To create an Apex Trigger that prevents duplicate job applications and automatically closes a job opening when a candidate is hired.
+
+Concepts Learned
+
+1. Apex Trigger
+An Apex Trigger is a piece of Apex code that automatically executes when records are inserted, updated, deleted or undeleted.
+
+2. Trigger Events
+
+- Before Insert: Executes before a new record is saved.
+- After Update: Executes after an existing record is updated.
+
+3. Handler Class
+A Handler Class contains the main business logic of a trigger. It helps keep code organized, reusable and maintainable.
+
+4. Duplicate Application Prevention
+Used a Set and SOQL query to identify existing candidate-job combinations and prevent duplicate applications using "addError()".
+
+5. Automatic Job Closure
+When an application's Stage changes to Hired, the related Job Opening's Status is automatically updated to Closed.
+
+6. Trigger.new
+Contains the new versions of records being processed.
+
+7. Trigger.oldMap
+Contains the previous versions of records, allowing us to identify changes.
+
+Key Activities
+
+1. Created "ApplicationTriggerHandler" Apex Class.
+2. Implemented "blockDuplicates()" method.
+3. Implemented "closeFilledJobs()" method.
+4. Created "ApplicationTrigger" on "Application__c".
+5. Tested duplicate application prevention.
+6. Tested automatic job closure after hiring.
+
+Key Learning
+
+Learned how to build a bulk-safe Apex Trigger using a separate Handler Class to automate Salesforce business processes.
+
+Outcome
+
+Successfully implemented trigger logic to prevent duplicate applications and automatically update job opening status when a candidate is hired.
