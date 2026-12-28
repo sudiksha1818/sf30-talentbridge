@@ -1,0 +1,41 @@
+Day 13 – Prove It Works: Test Classes
+
+Objective
+
+Learned how to create and execute Apex Test Classes to verify Salesforce Trigger functionality.
+
+Concepts Covered
+
+1. Apex Test Classes: Used test methods to verify Apex code functionality.
+2. @IsTest: Identifies a class or method used for testing.
+3. @TestSetup: Creates test data that can be reused by test methods.
+4. Duplicate Application Testing: Verified that duplicate applications are blocked.
+5. Hiring Rule Testing: Tested automatic job closure when an application stage changes to Hired.
+6. Bulk Testing: Tested the trigger with 200 application records.
+7. Assertions: Used assertions to check expected and actual results.
+8. Code Coverage: Checked Apex code coverage and created additional tests for the CandidateDuplicates class.
+
+Test Classes Created
+
+- ApplicationTriggerTest
+- CandidateDuplicatesTest
+
+Key Learnings
+
+- Importance of Apex testing.
+- Testing business logic using test methods.
+- Handling bulk records in Salesforce.
+- Identifying errors through test results.
+- Improving code coverage.
+
+Tools Used
+
+- Salesforce Developer Console
+- Apex
+- Apex Test Classes
+
+Conclusion
+
+Successfully practised Apex Test Classes, tested trigger functionality, and learned how to improve code coverage in Salesforce.
+
+Day 13/30 – PermiesIntelli Salesforce Challenge
