@@ -1,0 +1,19 @@
+Day 14 – Break-Fix Lab: The Bulk Hire
+
+Objective
+
+Identified and fixed a bulk-processing issue in Salesforce Apex.
+
+What I learned
+
+- Identified SOQL and DML statements inside loops.
+- Refactored the code using Sets and bulk SOQL queries.
+- Updated multiple Job Opening records together.
+- Created a test method to process 150 applications in one transaction.
+- Verified that the related Job Opening status changes to Closed.
+
+Key Learning
+
+Bulkification is important in Salesforce Apex to handle multiple records efficiently and avoid governor limit errors.
+
+Result: Successfully implemented and tested bulk hiring logic.
