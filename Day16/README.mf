@@ -1,0 +1,31 @@
+Day 16 – When Things Go Wrong
+
+Objective
+
+To handle application errors using custom exceptions and centralized error logging in Salesforce Apex.
+
+Key Activities
+
+1. Created a custom object "Error_Log__c" to store error details.
+2. Created a custom exception class "ApplicationException".
+3. Developed a Logger class to record errors.
+4. Created "StageService" to update application stages.
+5. Handled invalid stage values using custom exceptions.
+6. Used try-catch blocks to handle DML exceptions.
+7. Verified error records in the Error Logs tab.
+
+Key Concepts Learned
+
+- Custom Exceptions
+- Exception Handling
+- Try-Catch Blocks
+- DML Exceptions
+- Centralized Error Logging
+- Apex Sharing Rules
+
+Learning Outcome
+
+Learned how to handle unexpected errors, prevent unhandled failures, and maintain error records using Apex in Salesforce.
+
+Challenge: PermiesIntelli Salesforce 30 Days Challenge
+Day: 16/30
