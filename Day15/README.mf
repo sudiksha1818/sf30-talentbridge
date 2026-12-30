@@ -1,0 +1,32 @@
+Day 15 – Each Client Sees Only Its Own Jobs
+
+Objective
+
+Implement record-level security in Salesforce so that each Hiring Manager can access only the Job Openings belonging to their assigned client.
+
+Key Activities
+
+1. Configured Organization-Wide Defaults (OWD) for Job Opening as Private.
+2. Created a custom Apex Sharing Reason named Hiring Manager.
+3. Created a Hiring Manager lookup field on the Account object.
+4. Assigned the Hiring Manager to Nimbus Software.
+5. Developed the JobSharing Apex class to share Job Opening records.
+6. Executed the Apex code and verified sharing records using SOQL.
+7. Tested access by logging in as the Hiring Manager.
+
+Key Learning
+
+- Learned how Apex Managed Sharing works.
+- Understood the use of "Job_Opening__Share".
+- Learned how to use "UserOrGroupId", "AccessLevel", and "RowCause".
+- Understood how record-level security restricts access between clients.
+
+Final Output
+
+The Hiring Manager could access the two Nimbus Software job openings, while Orbit Fintech job openings were not visible.
+
+Conclusion
+
+Successfully implemented and tested client-specific record access using Apex Managed Sharing in Salesforce.
+
+Challenge: PermiesIntelli Salesforce 30-Day Challenge
